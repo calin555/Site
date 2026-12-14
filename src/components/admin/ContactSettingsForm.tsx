@@ -59,38 +59,6 @@ export function ContactSettingsForm({ settings }: ContactSettingsFormProps) {
           error={errors.sectionTitle}
           placeholder="Contact"
         />
-        <div className="grid gap-4 sm:grid-cols-2">
-          <Input
-            label="Etichetă telefon comenzi"
-            value={form.phoneOrdersLabel}
-            onChange={(e) => updateField("phoneOrdersLabel", e.target.value)}
-            error={errors.phoneOrdersLabel}
-            placeholder="Comenzi"
-          />
-          <Input
-            label="Telefon comenzi"
-            value={form.phoneOrders}
-            onChange={(e) => updateField("phoneOrders", e.target.value)}
-            error={errors.phoneOrders}
-            placeholder="0773 985 486"
-          />
-        </div>
-        <div className="grid gap-4 sm:grid-cols-2">
-          <Input
-            label="Etichetă telefon tehnic"
-            value={form.phoneTechnicalLabel}
-            onChange={(e) => updateField("phoneTechnicalLabel", e.target.value)}
-            error={errors.phoneTechnicalLabel}
-            placeholder="Tehnic"
-          />
-          <Input
-            label="Telefon tehnic"
-            value={form.phoneTechnical}
-            onChange={(e) => updateField("phoneTechnical", e.target.value)}
-            error={errors.phoneTechnical}
-            placeholder="0759 046 201"
-          />
-        </div>
         <Input
           label="Email"
           type="email"

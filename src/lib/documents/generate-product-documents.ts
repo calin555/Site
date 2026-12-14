@@ -351,7 +351,7 @@ export async function generateInstallationManualPdf(
         "Înlocuiți stația dacă RCD declanșează repetat fără sarcină conectată.",
       ],
       paragraphs: [
-        `Suport tehnic: ${siteConfig.contact.phoneTechnical} · ${siteConfig.contact.email}`,
+        `Suport tehnic: ${siteConfig.contact.email}`,
       ],
     },
     {
@@ -448,7 +448,7 @@ export async function generateCeCertificatePdf(
     },
     {
       label: "Importator / Distributor (RO)",
-      value: `${siteConfig.name}\n${siteConfig.contact.address}\nTel: ${siteConfig.contact.phone}`,
+      value: `${siteConfig.name}\n${siteConfig.contact.address}`,
     },
     {
       label: "Descriere produs / Product description",

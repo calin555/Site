@@ -6,10 +6,6 @@ const SETTINGS_ID = "default";
 
 function mapRow(row: {
   sectionTitle: string;
-  phoneOrdersLabel: string;
-  phoneOrders: string;
-  phoneTechnicalLabel: string;
-  phoneTechnical: string;
   email: string;
   address: string;
   hours: string;
@@ -17,10 +13,6 @@ function mapRow(row: {
 }): SiteContactSettings {
   return {
     sectionTitle: row.sectionTitle,
-    phoneOrdersLabel: row.phoneOrdersLabel,
-    phoneOrders: row.phoneOrders,
-    phoneTechnicalLabel: row.phoneTechnicalLabel,
-    phoneTechnical: row.phoneTechnical,
     email: row.email,
     address: row.address,
     hours: row.hours,
@@ -35,7 +27,7 @@ export async function dbGetSiteContactSettings(): Promise<SiteContactSettings | 
   const { data, error } = await supabase
     .from("site_contact_settings")
     .select(
-      "sectionTitle, phoneOrdersLabel, phoneOrders, phoneTechnicalLabel, phoneTechnical, email, address, hours, headerTagline"
+      "sectionTitle, email, address, hours, headerTagline"
     )
     .eq("id", SETTINGS_ID)
     .maybeSingle();
@@ -61,7 +53,7 @@ export async function dbUpsertSiteContactSettings(
       { onConflict: "id" }
     )
     .select(
-      "sectionTitle, phoneOrdersLabel, phoneOrders, phoneTechnicalLabel, phoneTechnical, email, address, hours, headerTagline"
+      "sectionTitle, email, address, hours, headerTagline"
     )
     .single();
 

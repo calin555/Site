@@ -16,8 +16,6 @@ export function buildLlmsTxt(): string {
 - Brand: ${seoConfig.siteName}
 - URL: ${base}
 - Email: ${siteConfig.contact.email}
-- Telefon comenzi: ${siteConfig.contact.phone}
-- Telefon tehnic: ${siteConfig.contact.phoneTechnical}
 - Program: ${siteConfig.contact.hours}
 - Adresă: ${siteConfig.contact.address}
 

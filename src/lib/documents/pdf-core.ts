@@ -206,7 +206,7 @@ export function drawPageFooter(
   totalPages: number
 ): void {
   const footer = sanitizePdfText(
-    `${siteConfig.name} · ${siteConfig.contact.email} · ${siteConfig.contact.phone}`
+    `${siteConfig.name} · ${siteConfig.contact.email}`
   );
   page.drawLine({
     start: { x: PAGE.margin, y: 40 },

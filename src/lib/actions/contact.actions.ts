@@ -29,7 +29,7 @@ export async function submitContactMessageAction(
       success: false,
       errors: {
         _form:
-          "Trimiterea mesajelor nu este configurată. Contactează-ne telefonic sau pe email.",
+          "Trimiterea mesajelor nu este configurată. Contactează-ne pe email.",
       },
     };
   }

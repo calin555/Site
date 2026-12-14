@@ -91,7 +91,6 @@ export async function generateOfferHtml(quote: QuoteRequest): Promise<string> {
       <h3 style="margin:0 0 8px;font-size:14px;color:#666">Furnizor</h3>
       <p style="margin:0"><strong>${siteConfig.name}</strong></p>
       <p style="margin:4px 0 0;font-size:13px">${contact.email}</p>
-      <p style="margin:4px 0 0;font-size:13px">${contact.phoneOrders}</p>
     </div>
     <div class="box">
       <h3 style="margin:0 0 8px;font-size:14px;color:#666">Client</h3>

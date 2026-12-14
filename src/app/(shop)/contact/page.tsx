@@ -1,12 +1,11 @@
 import type { Metadata } from "next";
-import { Phone, Mail, MapPin, Clock, MessageSquare } from "lucide-react";
+import { Mail, MapPin, Clock, MessageSquare } from "lucide-react";
 import { PageHeader } from "@/components/shared/PageHeader";
 import { Container } from "@/components/shared/Container";
 import { Breadcrumbs } from "@/components/shared/Breadcrumbs";
 import { Card } from "@/components/ui/Card";
 import { ContactForm } from "@/components/shop/contact/ContactForm";
 import { getSiteContactSettings } from "@/lib/services/site-contact.service";
-import { phoneToTel } from "@/types/site-contact";
 import { buildPageMetadata } from "@/lib/seo/metadata";
 
 export const metadata: Metadata = buildPageMetadata({
@@ -29,18 +28,6 @@ export default async function ContactPage({ searchParams }: ContactPageProps) {
 
   const contactMethods = [
     {
-      icon: Phone,
-      title: contact.phoneOrdersLabel,
-      value: contact.phoneOrders,
-      href: `tel:${phoneToTel(contact.phoneOrders)}`,
-    },
-    {
-      icon: Phone,
-      title: contact.phoneTechnicalLabel,
-      value: contact.phoneTechnical,
-      href: `tel:${phoneToTel(contact.phoneTechnical)}`,
-    },
-    {
       icon: Mail,
       title: "Email",
       value: contact.email,
@@ -62,7 +49,7 @@ export default async function ContactPage({ searchParams }: ContactPageProps) {
     <>
       <PageHeader
         title="Contact"
-        description="Suntem aici să te ajutăm. Scrie-ne sau sună-ne pentru consultanță gratuită."
+        description="Suntem aici să te ajutăm. Scrie-ne pentru consultanță gratuită."
       />
       <Container className="py-8">
         <Breadcrumbs items={[{ label: "Contact" }]} className="mb-8" />

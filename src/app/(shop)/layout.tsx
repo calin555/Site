@@ -1,7 +1,6 @@
 import { Suspense } from "react";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
-import { WhatsAppFloatingButton } from "@/components/layout/WhatsAppFloatingButton";
 import { AuthSessionHandler } from "@/components/auth/AuthSessionHandler";
 import { JsonLd } from "@/components/seo/JsonLd";
 import {
@@ -42,7 +41,6 @@ export default async function ShopLayout({
         <Header contact={contact} />
         <main className="min-w-0 flex-1">{children}</main>
         <Footer contact={contact} />
-        <WhatsAppFloatingButton phone={contact.phoneOrders} />
       </div>
     </>
   );

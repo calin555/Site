@@ -1,9 +1,9 @@
 import Link from "next/link";
-import { ArrowRight, Phone, Mail, MessageCircle } from "lucide-react";
+import { ArrowRight, Mail } from "lucide-react";
 import { AnimateIn } from "@/components/shared/AnimateIn";
 import { Container } from "@/components/shared/Container";
 import { Button } from "@/components/ui/Button";
-import { phoneToTel, type SiteContactSettings } from "@/types/site-contact";
+import { type SiteContactSettings } from "@/types/site-contact";
 
 interface ContactCTAProps {
   contact: SiteContactSettings;
@@ -50,18 +50,6 @@ export function ContactCTA({ contact }: ContactCTAProps) {
                     <ArrowRight className="h-4 w-4" />
                   </Button>
                 </Link>
-                <a
-                  href={`tel:${phoneToTel(contact.phoneOrders)}`}
-                >
-                  <Button
-                    variant="outline"
-                    size="lg"
-                    className="w-full border-white/30 bg-white/10 text-white backdrop-blur-sm hover:bg-white/20 hover:text-white sm:w-auto"
-                  >
-                    <Phone className="h-4 w-4" />
-                    {contact.phoneOrders}
-                  </Button>
-                </a>
               </div>
             </div>
           </AnimateIn>
@@ -69,18 +57,6 @@ export function ContactCTA({ contact }: ContactCTAProps) {
           <AnimateIn delay={200}>
             <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-1">
               {[
-                {
-                  icon: Phone,
-                  title: contact.phoneOrdersLabel,
-                  value: contact.phoneOrders,
-                  href: `tel:${phoneToTel(contact.phoneOrders)}`,
-                },
-                {
-                  icon: MessageCircle,
-                  title: contact.phoneTechnicalLabel,
-                  value: contact.phoneTechnical,
-                  href: `tel:${phoneToTel(contact.phoneTechnical)}`,
-                },
                 {
                   icon: Mail,
                   title: "Email",

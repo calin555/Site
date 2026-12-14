@@ -1,9 +1,9 @@
 import Link from "next/link";
-import { Zap, Phone, Mail, MapPin, Facebook, Linkedin, Instagram } from "lucide-react";
+import { Zap, Mail, MapPin, Facebook, Linkedin, Instagram } from "lucide-react";
 import { siteConfig } from "@/config/site";
 import { legalPaths } from "@/config/legal";
 import { Container } from "@/components/shared/Container";
-import { phoneToTel, type SiteContactSettings } from "@/types/site-contact";
+import { type SiteContactSettings } from "@/types/site-contact";
 
 interface FooterProps {
   contact: SiteContactSettings;
@@ -104,30 +104,6 @@ export function Footer({ contact }: FooterProps) {
               {contact.sectionTitle}
             </h3>
             <ul className="space-y-3">
-              <li className="flex items-start gap-2.5 text-sm">
-                <Phone className="mt-0.5 h-4 w-4 shrink-0 text-brand-400" />
-                <div>
-                  <p className="text-white">{contact.phoneOrdersLabel}</p>
-                  <a
-                    href={`tel:${phoneToTel(contact.phoneOrders)}`}
-                    className="hover:text-brand-400"
-                  >
-                    {contact.phoneOrders}
-                  </a>
-                </div>
-              </li>
-              <li className="flex items-start gap-2.5 text-sm">
-                <Phone className="mt-0.5 h-4 w-4 shrink-0 text-brand-400" />
-                <div>
-                  <p className="text-white">{contact.phoneTechnicalLabel}</p>
-                  <a
-                    href={`tel:${phoneToTel(contact.phoneTechnical)}`}
-                    className="hover:text-brand-400"
-                  >
-                    {contact.phoneTechnical}
-                  </a>
-                </div>
-              </li>
               <li className="flex items-center gap-2.5 text-sm">
                 <Mail className="h-4 w-4 shrink-0 text-brand-400" />
                 <a

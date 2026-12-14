@@ -30,7 +30,6 @@ export function buildOrganizationSchema() {
       "Instalare ANRE",
     ],
     email: siteConfig.contact.email,
-    telephone: siteConfig.contact.phone,
     address: {
       "@type": "PostalAddress",
       addressLocality: "București",
@@ -40,17 +39,10 @@ export function buildOrganizationSchema() {
     contactPoint: [
       {
         "@type": "ContactPoint",
-        telephone: siteConfig.contact.phone,
+        email: siteConfig.contact.email,
         contactType: "sales",
         areaServed: "RO",
         availableLanguage: ["Romanian", "English"],
-      },
-      {
-        "@type": "ContactPoint",
-        telephone: siteConfig.contact.phoneTechnical,
-        contactType: "technical support",
-        areaServed: "RO",
-        availableLanguage: ["Romanian"],
       },
     ],
   };
@@ -67,7 +59,6 @@ export function buildLocalBusinessSchema() {
     image: getSiteOgImageUrl(),
     description:
       "Furnizor de stații încărcare mașini electrice, wallbox AC, stații rapide DC și servicii de instalare în România.",
-    telephone: siteConfig.contact.phone,
     email: siteConfig.contact.email,
     address: {
       "@type": "PostalAddress",

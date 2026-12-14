@@ -82,8 +82,7 @@ export async function generateInvoiceHtml(order: OrderRecord): Promise<string> {
     <div class="box">
       <strong>Furnizor</strong>
       <p>${siteConfig.name}<br>
-      ${contact.email}<br>
-      ${contact.phoneOrders}</p>
+      ${contact.email}</p>
     </div>
     <div class="box">
       <strong>Client</strong>

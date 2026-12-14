@@ -8,12 +8,6 @@ import { saveSiteContactSettings } from "@/lib/services/site-contact.service";
 
 const contactSchema = z.object({
   sectionTitle: z.string().min(1, "Titlul secțiunii este obligatoriu"),
-  phoneOrdersLabel: z.string().min(1, "Eticheta pentru comenzi este obligatorie"),
-  phoneOrders: z.string().min(6, "Numărul de telefon este prea scurt"),
-  phoneTechnicalLabel: z
-    .string()
-    .min(1, "Eticheta pentru suport tehnic este obligatorie"),
-  phoneTechnical: z.string().min(6, "Numărul de telefon este prea scurt"),
   email: z.string().email("Adresa de email nu este validă"),
   address: z.string().min(2, "Adresa este obligatorie"),
   hours: z.string().min(2, "Programul este obligatoriu"),

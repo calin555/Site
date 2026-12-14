@@ -8,7 +8,6 @@ import {
   X,
   ShoppingCart,
   User,
-  Phone,
   Mail,
   Clock,
   Zap,
@@ -18,7 +17,7 @@ import { cn } from "@/lib/utils";
 import { Container } from "@/components/shared/Container";
 import { HeaderSearch } from "@/components/layout/HeaderSearch";
 import { HeaderAccountMenu } from "@/components/layout/HeaderAccountMenu";
-import { phoneToTel, type SiteContactSettings } from "@/types/site-contact";
+import { type SiteContactSettings } from "@/types/site-contact";
 import { useHeaderState } from "@/lib/header-state/client";
 
 interface HeaderProps {
@@ -43,13 +42,6 @@ export function Header({ contact }: HeaderProps) {
                 <Clock className="h-3.5 w-3.5 text-brand-400" />
                 {contact.hours}
               </span>
-              <a
-                href={`tel:${phoneToTel(contact.phoneOrders)}`}
-                className="flex items-center gap-1.5 transition-colors hover:text-white"
-              >
-                <Phone className="h-3.5 w-3.5 text-brand-400" />
-                {contact.phoneOrders}
-              </a>
               <a
                 href={`mailto:${contact.email}`}
                 className="flex items-center gap-1.5 transition-colors hover:text-white"
